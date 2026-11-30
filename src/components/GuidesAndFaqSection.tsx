@@ -55,7 +55,7 @@ export function GuidesAndFaqSection({ onOpenQuote }: GuidesAndFaqSectionProps) {
                     className="w-full h-80 sm:h-96 object-cover object-center"
                   />
                   <div className="absolute bottom-4 left-4 right-4 rounded-2xl bg-white/95 backdrop-blur-md border border-slate-200 p-4 shadow-sm">
-                    <div className="font-mono text-[10px] font-bold uppercase tracking-wider text-orange-600">
+                    <div className="font-mono text-xs font-bold uppercase tracking-wider text-orange-600">
                       Straight Answers · No Jargon
                     </div>
                     <div className="mt-1 text-sm font-extrabold text-slate-900">
@@ -63,7 +63,7 @@ export function GuidesAndFaqSection({ onOpenQuote }: GuidesAndFaqSectionProps) {
                     </div>
                     <a
                       href={BUSINESS_INFO.phoneHref}
-                      className="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-sky-700 hover:text-orange-600"
+                      className="mt-2 inline-flex items-center gap-1.5 text-sm font-bold text-sky-700 hover:text-orange-600"
                     >
                       <Phone className="w-3.5 h-3.5" />
                       Ring {BUSINESS_INFO.phoneDisplay}
@@ -75,7 +75,7 @@ export function GuidesAndFaqSection({ onOpenQuote }: GuidesAndFaqSectionProps) {
 
             {/* Right Accordion */}
             <div className="lg:col-span-7">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-sky-50 border border-sky-200 px-3 py-1 font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-sky-700">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-sky-50 border border-sky-200 px-3 py-1 font-mono text-xs font-bold uppercase tracking-[0.16em] text-sky-700">
                 <HelpCircle className="w-3.5 h-3.5 text-sky-600" />
                 Frequently Asked Questions
               </span>
@@ -146,7 +146,7 @@ export function GuidesAndFaqSection({ onOpenQuote }: GuidesAndFaqSectionProps) {
         <div className="mx-auto max-w-[1380px] px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
             <div className="max-w-2xl">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-orange-50 border border-orange-200 px-3 py-1 font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-orange-700">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-orange-50 border border-orange-200 px-3 py-1 font-mono text-xs font-bold uppercase tracking-[0.16em] text-orange-700">
                 <BookOpen className="w-3.5 h-3.5 text-orange-600" />
                 Local Heating &amp; Plumbing Guides
               </span>
@@ -160,7 +160,7 @@ export function GuidesAndFaqSection({ onOpenQuote }: GuidesAndFaqSectionProps) {
             </div>
             <Link
               to="/blog/"
-              className="inline-flex items-center gap-2 rounded-full bg-white border border-slate-200 hover:border-sky-300 px-5 py-2.5 text-xs font-bold text-slate-900 shadow-xs transition-all self-start md:self-auto"
+              className="inline-flex items-center gap-2 rounded-full bg-white border border-slate-200 hover:border-sky-300 px-5 py-2.5 text-sm font-bold text-slate-900 shadow-xs transition-all self-start md:self-auto"
             >
               <span>Browse All {BLOG_POSTS.length} Guides</span>
               <ArrowRight className="w-3.5 h-3.5 text-sky-600" />
@@ -184,7 +184,7 @@ export function GuidesAndFaqSection({ onOpenQuote }: GuidesAndFaqSectionProps) {
                     loading="lazy"
                     className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
                   />
-                  <div className="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-white/95 border border-slate-200 px-2.5 py-1 font-mono text-[10px] font-bold text-slate-700 shadow-2xs">
+                  <div className="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-white/95 border border-slate-200 px-2.5 py-1 font-mono text-sm font-bold text-slate-700 shadow-2xs">
                     <Calendar className="w-3 h-3 text-sky-600" />
                     <span>{post.date}</span>
                   </div>
@@ -203,7 +203,7 @@ export function GuidesAndFaqSection({ onOpenQuote }: GuidesAndFaqSectionProps) {
                   <div className="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between">
                     <Link
                       to={post.path}
-                      className="inline-flex items-center gap-1.5 text-xs font-bold text-sky-700 hover:text-orange-600 transition-colors"
+                      className="inline-flex items-center gap-1.5 text-sm font-bold text-sky-700 hover:text-orange-600 transition-colors"
                     >
                       <span>Read Full Guide</span>
                       <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
@@ -211,7 +211,7 @@ export function GuidesAndFaqSection({ onOpenQuote }: GuidesAndFaqSectionProps) {
                     <button
                       type="button"
                       onClick={() => setActivePost(post)}
-                      className="font-mono text-[10px] font-bold text-slate-500 hover:text-sky-700 cursor-pointer"
+                      className="font-mono text-xs font-bold text-slate-500 hover:text-sky-700 cursor-pointer"
                     >
                       Quick Read
                     </button>
@@ -264,7 +264,7 @@ export function GuidesAndFaqSection({ onOpenQuote }: GuidesAndFaqSectionProps) {
               </div>
 
               <div className="p-6 sm:p-8">
-                <div className="flex flex-wrap items-center gap-2 font-mono text-[10.5px] font-bold text-sky-700 mb-2">
+                <div className="flex flex-wrap items-center gap-2 font-mono text-sm font-bold text-sky-700 mb-2">
                   <ShieldCheck className="w-3.5 h-3.5 text-amber-500" />
                   <span>A.S. Plumbing Field Guide · {activePost.date}</span>
                 </div>
@@ -316,14 +316,14 @@ export function GuidesAndFaqSection({ onOpenQuote }: GuidesAndFaqSectionProps) {
                       setActivePost(null);
                       onOpenQuote('boiler-repair');
                     }}
-                    className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-orange-600 to-amber-500 px-5 py-2.5 text-xs font-bold text-white shadow-sm hover:brightness-105 cursor-pointer"
+                    className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-orange-600 to-amber-500 px-5 py-2.5 text-sm font-bold text-white shadow-sm hover:brightness-105 cursor-pointer"
                   >
                     <span>Book a Local Engineer</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </button>
                   <a
                     href={BUSINESS_INFO.phoneHref}
-                    className="inline-flex items-center gap-2 rounded-full bg-slate-100 border border-slate-200 px-5 py-2.5 text-xs font-bold text-slate-900"
+                    className="inline-flex items-center gap-2 rounded-full bg-slate-100 border border-slate-200 px-5 py-2.5 text-sm font-bold text-slate-900"
                   >
                     <Phone className="w-3.5 h-3.5 text-sky-600" />
                     <span>{BUSINESS_INFO.phoneDisplay}</span>

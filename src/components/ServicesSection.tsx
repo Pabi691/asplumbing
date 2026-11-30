@@ -76,7 +76,7 @@ export function ServicesSection({ onOpenQuote }: ServicesSectionProps) {
         {/* Section Header */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
           <div className="max-w-2xl">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-sky-50 border border-sky-200 px-3 py-1 font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-sky-700">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-sky-50 border border-sky-200 px-3 py-1 font-mono text-xs font-bold uppercase tracking-[0.16em] text-sky-700">
               <ShieldCheck className="w-3.5 h-3.5 text-sky-600" />
               Gas Safe #{BUSINESS_INFO.gasSafeId} · Complete Service Catalog
             </span>
@@ -143,7 +143,7 @@ export function ServicesSection({ onOpenQuote }: ServicesSectionProps) {
                   />
                   <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-white/90 via-white/30 to-transparent" />
                   <div
-                    className={`absolute top-4 left-4 inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[11px] font-bold shadow-sm backdrop-blur-md border ${
+                    className={`absolute top-4 left-4 inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold shadow-sm backdrop-blur-md border ${
                       isEmerg
                         ? 'bg-rose-50/95 border-rose-200 text-rose-700'
                         : isPlumb
@@ -160,7 +160,7 @@ export function ServicesSection({ onOpenQuote }: ServicesSectionProps) {
                 <div className="flex-1 p-6 flex flex-col justify-between">
                   <div>
                     <div className="flex items-center justify-between gap-2 mb-2">
-                      <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                      <span className="font-mono text-xs font-bold uppercase tracking-wider text-slate-400">
                         {svc.tag}
                       </span>
                     </div>
@@ -173,7 +173,7 @@ export function ServicesSection({ onOpenQuote }: ServicesSectionProps) {
 
                     {/* Typical Use Case Box from original site */}
                     <div className="mt-4 rounded-xl bg-sky-50/70 border-l-4 border-sky-500 p-3.5">
-                      <div className="flex items-center gap-1.5 text-xs font-bold text-slate-900 mb-1">
+                      <div className="flex items-center gap-1.5 text-sm font-bold text-slate-900 mb-1">
                         <Lightbulb className="w-3.5 h-3.5 text-sky-600 shrink-0" />
                         <span>Typical use case</span>
                       </div>
@@ -187,7 +187,7 @@ export function ServicesSection({ onOpenQuote }: ServicesSectionProps) {
                   <div className="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
                     <Link
                       to={svc.path}
-                      className="inline-flex items-center gap-1.5 text-xs font-bold text-sky-700 hover:text-orange-600 transition-colors"
+                      className="inline-flex items-center gap-1.5 text-sm font-bold text-sky-700 hover:text-orange-600 transition-colors"
                     >
                       <span>View service page</span>
                       <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
@@ -197,14 +197,14 @@ export function ServicesSection({ onOpenQuote }: ServicesSectionProps) {
                       <button
                         type="button"
                         onClick={() => setSelectedService(svc)}
-                        className="rounded-full bg-slate-100 hover:bg-sky-50 border border-slate-200 px-3 py-1.5 text-[11px] font-bold text-slate-700 hover:text-sky-800 transition-colors cursor-pointer"
+                        className="rounded-full bg-slate-100 hover:bg-sky-50 border border-slate-200 px-3 py-1.5 text-sm font-bold text-slate-700 hover:text-sky-800 transition-colors cursor-pointer"
                       >
                         Quick View
                       </button>
                       <button
                         type="button"
                         onClick={() => onOpenQuote(svc.id)}
-                        className="inline-flex items-center gap-1 rounded-full bg-orange-50 hover:bg-orange-600 border border-orange-200 px-3 py-1.5 text-[11px] font-bold text-orange-700 hover:text-white transition-colors cursor-pointer"
+                        className="inline-flex items-center gap-1 rounded-full bg-orange-50 hover:bg-orange-600 border border-orange-200 px-3 py-1.5 text-xs font-bold text-orange-700 hover:text-white transition-colors cursor-pointer"
                       >
                         <span>Quote</span>
                         <ArrowUpRight className="w-3.5 h-3.5" />
@@ -221,7 +221,7 @@ export function ServicesSection({ onOpenQuote }: ServicesSectionProps) {
         <div id="pricing" className="mt-16 rounded-3xl bg-slate-50/90 border border-slate-200/90 p-6 sm:p-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
             <div className="max-w-2xl">
-              <span className="font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-orange-600">
+              <span className="font-mono text-xs font-bold uppercase tracking-[0.16em] text-orange-600">
                 Honest &amp; Upfront Pricing
               </span>
               <h3 className="mt-1.5 text-2xl sm:text-3xl font-extrabold text-slate-900">
@@ -234,7 +234,7 @@ export function ServicesSection({ onOpenQuote }: ServicesSectionProps) {
             </div>
             <a
               href={BUSINESS_INFO.phoneHref}
-              className="inline-flex items-center gap-2 rounded-full bg-white border border-slate-200 hover:border-sky-300 px-5 py-2.5 text-xs font-bold text-slate-900 shadow-xs transition-all shrink-0 self-start md:self-auto"
+              className="inline-flex items-center gap-2 rounded-full bg-white border border-slate-200 hover:border-sky-300 px-5 py-2.5 text-sm font-bold text-slate-900 shadow-xs transition-all shrink-0 self-start md:self-auto"
             >
               <Phone className="w-3.5 h-3.5 text-sky-600" />
               <span>Ask {BUSINESS_INFO.phoneDisplay}</span>
@@ -278,7 +278,7 @@ export function ServicesSection({ onOpenQuote }: ServicesSectionProps) {
                       {tier.summary}
                     </p>
                   </div>
-                  <div className={`mt-4 pt-3 border-t border-slate-100 font-mono text-[11px] font-bold ${badgeColor}`}>
+                  <div className={`mt-4 pt-3 border-t border-slate-100 font-mono text-xs font-bold ${badgeColor}`}>
                     ✓ {tier.badge}
                   </div>
                 </div>
@@ -326,7 +326,7 @@ export function ServicesSection({ onOpenQuote }: ServicesSectionProps) {
                 >
                   <X className="w-4 h-4" />
                 </button>
-                <div className="absolute bottom-3 left-6 inline-flex items-center gap-1.5 rounded-full bg-white/95 border border-slate-200 px-3 py-1 font-mono text-[10.5px] font-bold text-sky-700 shadow-xs">
+                <div className="absolute bottom-3 left-6 inline-flex items-center gap-1.5 rounded-full bg-white/95 border border-slate-200 px-3 py-1 font-mono text-sm font-bold text-sky-700 shadow-xs">
                   <ShieldCheck className="w-3.5 h-3.5 text-amber-500" />
                   Gas Safe #{BUSINESS_INFO.gasSafeId} · {selectedService.badgeText}
                 </div>
@@ -344,7 +344,7 @@ export function ServicesSection({ onOpenQuote }: ServicesSectionProps) {
                 </p>
 
                 <div className="mt-5 rounded-2xl bg-slate-50 border border-slate-200 p-4">
-                  <div className="font-mono text-[10.5px] font-bold uppercase tracking-wider text-slate-500 mb-2.5">
+                  <div className="font-mono text-xs font-bold uppercase tracking-wider text-slate-500 mb-2.5">
                     What&apos;s Included
                   </div>
                   <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">

@@ -28,7 +28,7 @@ export function BlogPostPage({ post, onOpenQuote }: BlogPostPageProps) {
     <div className="min-h-screen bg-[#F8FAFC] text-slate-900">
       <section className="bg-gradient-to-br from-sky-50 via-white to-orange-50/50 border-b border-slate-200 py-10 sm:py-14">
         <div className="mx-auto max-w-[1380px] px-4 sm:px-6 lg:px-8">
-          <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-500 mb-4">
+          <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-[13px] font-semibold text-slate-500 mb-4">
             <Link to="/" className="inline-flex items-center gap-1 hover:text-sky-700">
               <Home className="w-3.5 h-3.5" /> Home
             </Link>
@@ -41,11 +41,11 @@ export function BlogPostPage({ post, onOpenQuote }: BlogPostPageProps) {
           </nav>
 
           <div className="flex flex-wrap items-center gap-3 mb-3">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-50 border border-amber-200 px-3 py-1 font-mono text-[10.5px] font-bold text-amber-900">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-50 border border-amber-200 px-3 py-1 font-mono text-[13px] font-bold text-amber-900">
               <ShieldCheck className="w-3.5 h-3.5 text-amber-600" />
               Gas Safe #{BUSINESS_INFO.gasSafeId}
             </span>
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-white border border-slate-200 px-3 py-1 font-mono text-[10.5px] font-semibold text-slate-600">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-white border border-slate-200 px-3 py-1 font-mono text-xs font-semibold text-slate-600">
               <Calendar className="w-3.5 h-3.5 text-sky-600" />
               {post.date}
             </span>
@@ -106,7 +106,7 @@ export function BlogPostPage({ post, onOpenQuote }: BlogPostPageProps) {
             <div className="mt-10 pt-6 border-t border-slate-200 flex items-center justify-between">
               <Link
                 to="/blog/"
-                className="inline-flex items-center gap-2 rounded-full bg-slate-100 hover:bg-slate-200 px-5 py-2.5 text-xs font-bold text-slate-800"
+                className="inline-flex items-center gap-2 rounded-full bg-slate-100 hover:bg-slate-200 px-5 py-2.5 text-sm font-bold text-slate-800"
               >
                 <ArrowLeft className="w-4 h-4" />
                 Back to All {BLOG_POSTS.length} Guides
@@ -117,7 +117,7 @@ export function BlogPostPage({ post, onOpenQuote }: BlogPostPageProps) {
           {/* Sticky Engineer Sidebar */}
           <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
             <div className="rounded-3xl bg-white border border-slate-200 p-6 shadow-sm">
-              <div className="font-mono text-[10.5px] font-bold uppercase tracking-wider text-orange-600">
+              <div className="font-mono text-xs font-bold uppercase tracking-wider text-orange-600">
                 24/7 Local Engineer Support
               </div>
               <h3 className="mt-1.5 text-xl font-extrabold text-slate-900">
@@ -132,7 +132,7 @@ export function BlogPostPage({ post, onOpenQuote }: BlogPostPageProps) {
                 <button
                   type="button"
                   onClick={() => onOpenQuote('boiler-repair')}
-                  className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-orange-600 to-amber-500 px-5 py-3 text-xs font-bold text-white shadow-sm hover:brightness-105 cursor-pointer"
+                  className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-orange-600 to-amber-500 px-5 py-3 text-sm font-bold text-white shadow-sm hover:brightness-105 cursor-pointer"
                 >
                   <span>Request Fixed Written Quote</span>
                   <ArrowRight className="w-4 h-4" />
@@ -148,7 +148,7 @@ export function BlogPostPage({ post, onOpenQuote }: BlogPostPageProps) {
                   href={BUSINESS_INFO.whatsappHref}
                   target="_blank"
                   rel="noreferrer"
-                  className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-emerald-50 border border-emerald-200 hover:bg-emerald-600 px-5 py-3 text-xs font-bold text-emerald-800 hover:text-white transition-colors"
+                  className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-emerald-50 border border-emerald-200 hover:bg-emerald-600 px-5 py-3 text-sm font-bold text-emerald-800 hover:text-white transition-colors"
                 >
                   <MessageCircle className="w-4 h-4" />
                   <span>WhatsApp Engineer</span>
@@ -157,7 +157,7 @@ export function BlogPostPage({ post, onOpenQuote }: BlogPostPageProps) {
             </div>
 
             <div className="rounded-3xl bg-white border border-slate-200 p-6 shadow-xs">
-              <div className="font-mono text-[10.5px] font-bold uppercase tracking-wider text-sky-700 mb-4">
+              <div className="font-mono text-xs font-bold uppercase tracking-wider text-sky-700 mb-4">
                 More Heating Guides
               </div>
               <div className="space-y-4">
@@ -173,10 +173,10 @@ export function BlogPostPage({ post, onOpenQuote }: BlogPostPageProps) {
                       className="w-16 h-16 rounded-xl object-cover border border-slate-200 shrink-0"
                     />
                     <div className="min-w-0">
-                      <div className="text-xs font-bold text-slate-900 group-hover:text-sky-700 line-clamp-2">
+                      <div className="text-sm font-bold text-slate-900 group-hover:text-sky-700 line-clamp-2">
                         {rel.title}
                       </div>
-                      <div className="mt-1 font-mono text-[10px] text-slate-400">
+                      <div className="mt-1 font-mono text-xs text-slate-400">
                         {rel.date}
                       </div>
                     </div>

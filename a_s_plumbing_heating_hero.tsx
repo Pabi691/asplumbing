@@ -310,10 +310,10 @@ export const ASBrandLogo = ({ compact = false }: { compact?: boolean }) => (
     </div>
     {!compact && (
       <div className="flex flex-col leading-none min-w-0">
-        <span className="truncate text-[12px] sm:text-[13.5px] font-extrabold tracking-tight text-slate-900">
+        <span className="truncate text-[13px] sm:text-[15px] font-extrabold tracking-tight text-slate-900">
           A.S. Plumbing <span className="text-orange-600">&amp;</span> Heating
         </span>
-        <span className="mt-1 font-mono text-[8.5px] sm:text-[9.5px] uppercase tracking-[0.12em] sm:tracking-[0.16em] text-slate-500 truncate">
+        <span className="mt-1 font-mono text-[10.5px] sm:text-[11px] uppercase tracking-[0.1em] sm:tracking-[0.14em] text-slate-500 truncate">
           <span className="hidden sm:inline">Engineers · Dewsbury WF12</span>
           <span className="sm:hidden">Dewsbury · WF12</span>
         </span>
@@ -474,7 +474,7 @@ const PressureGaugeSVG = ({
           x="50"
           y="46"
           textAnchor="middle"
-          className="fill-slate-900 font-mono text-[14px] font-bold"
+          className="fill-slate-900 font-mono text-[15px] font-bold"
         >
           {pressureBar.toFixed(1)}
         </text>
@@ -482,7 +482,7 @@ const PressureGaugeSVG = ({
           x="50"
           y="58"
           textAnchor="middle"
-          className="fill-slate-500 font-mono text-[7.5px] uppercase tracking-widest"
+          className="fill-slate-500 font-mono text-[9px] uppercase tracking-widest"
         >
           BAR
         </text>
@@ -513,11 +513,11 @@ const BoilerTelemetryModule = ({
             className="w-4 h-4 shrink-0"
             style={{ color: activeMode.accentHex }}
           />
-          <h3 className="text-xs sm:text-[13px] font-bold text-slate-900 truncate">
+          <h3 className="text-sm sm:text-[15px] font-bold text-slate-900 truncate">
             {activeMode.telemetryTitle}
           </h3>
         </div>
-        <span className="font-mono text-[10.5px] font-semibold px-2 py-0.5 rounded-md bg-emerald-50 border border-emerald-200 text-emerald-700 shrink-0">
+        <span className="font-mono text-xs font-semibold px-2.5 py-0.5 rounded-md bg-emerald-50 border border-emerald-200 text-emerald-700 shrink-0">
           {efficiencyPct}% ErP A
         </span>
       </div>
@@ -532,7 +532,7 @@ const BoilerTelemetryModule = ({
         <div className="flex-1 min-w-0">
           <div className="flex items-center justify-between gap-2">
             <div className="min-w-0">
-              <div className="text-[10.5px] sm:text-[11px] font-medium text-slate-500 truncate">
+              <div className="text-xs sm:text-[13px] font-medium text-slate-500 truncate">
                 Condensing Flow Target
               </div>
               <div className="mt-0.5 flex flex-wrap items-baseline gap-x-1.5">
@@ -540,7 +540,7 @@ const BoilerTelemetryModule = ({
                   {boilerTemp}°C
                 </span>
                 <span
-                  className="font-mono text-[9.5px] sm:text-[10px] font-semibold uppercase"
+                  className="font-mono text-[11px] sm:text-xs font-semibold uppercase"
                   style={{ color: activeMode.accentHex }}
                 >
                   {boilerTemp <= 62 ? 'Eco Condensing' : 'Boost Output'}
@@ -553,7 +553,7 @@ const BoilerTelemetryModule = ({
                 type="button"
                 aria-label="Decrease target temperature"
                 onClick={() => setBoilerTemp((t) => Math.max(55, t - 1))}
-                className="inline-flex h-7 w-7 sm:h-8 sm:w-8 items-center justify-center rounded-lg bg-white border border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-100 transition-colors cursor-pointer shadow-xs"
+                className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-white border border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-100 transition-colors cursor-pointer shadow-xs"
               >
                 <Minus className="w-3.5 h-3.5" />
               </button>
@@ -561,7 +561,7 @@ const BoilerTelemetryModule = ({
                 type="button"
                 aria-label="Increase target temperature"
                 onClick={() => setBoilerTemp((t) => Math.min(75, t + 1))}
-                className="inline-flex h-7 w-7 sm:h-8 sm:w-8 items-center justify-center rounded-lg bg-white border border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-100 transition-colors cursor-pointer shadow-xs"
+                className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-white border border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-100 transition-colors cursor-pointer shadow-xs"
               >
                 <Plus className="w-3.5 h-3.5" />
               </button>
@@ -569,7 +569,7 @@ const BoilerTelemetryModule = ({
           </div>
 
           <div className="mt-2 flex items-center gap-2">
-            <span className="font-mono text-[10px] text-slate-400">55°C</span>
+            <span className="font-mono text-xs text-slate-400">55°C</span>
             <input
               type="range"
               min={55}
@@ -580,10 +580,10 @@ const BoilerTelemetryModule = ({
               style={{ accentColor: activeMode.accentHex }}
               className="w-full h-1.5 rounded-lg bg-slate-200 cursor-pointer"
             />
-            <span className="font-mono text-[10px] text-slate-400">75°C</span>
+            <span className="font-mono text-xs text-slate-400">75°C</span>
           </div>
 
-          <div className="mt-2 flex items-center justify-between gap-2 text-[10px] sm:text-[10.5px] font-mono text-slate-600">
+          <div className="mt-2 flex items-center justify-between gap-2 text-xs font-mono text-slate-600">
             <span className="truncate font-medium">{activeMode.pressureLabel}</span>
             <span className="flex items-center gap-1.5 shrink-0 text-slate-700">
               <span
@@ -757,20 +757,20 @@ const EngineeringCommandCard = ({
             </div>
 
             {/* MODULE B: LIVE WEST YORKSHIRE AREA & ETA CHECKER */}
-            <div className="rounded-2xl bg-slate-50/90 border border-slate-200/90 p-3.5">
-              <div className="flex items-center justify-between gap-2 mb-2">
+            <div className="rounded-2xl bg-slate-50/90 border border-slate-200/90 p-3.5 sm:p-4">
+              <div className="flex items-center justify-between gap-2 mb-2.5">
                 <div className="flex items-center gap-2">
-                  <Navigation className="w-3.5 h-3.5 text-sky-600 shrink-0" />
-                  <span className="text-xs font-bold text-slate-900">
+                  <Navigation className="w-4 h-4 text-sky-600 shrink-0" />
+                  <span className="text-sm sm:text-[15px] font-bold text-slate-900">
                     West Yorkshire Live Engineer ETA
                   </span>
                 </div>
-                <span className="font-mono text-[10px] font-medium text-slate-500">
+                <span className="font-mono text-xs font-medium text-slate-500 shrink-0">
                   {selectedArea.distance}
                 </span>
               </div>
 
-              <div className="flex flex-wrap gap-1.5">
+              <div className="flex flex-wrap gap-1.5 sm:gap-2">
                 {WEST_YORKSHIRE_AREAS.map((area) => {
                   const active = area.id === selectedArea.id;
                   return (
@@ -778,10 +778,10 @@ const EngineeringCommandCard = ({
                       key={area.id}
                       type="button"
                       onClick={() => onSelectArea(area)}
-                      className={`rounded-lg px-2.5 py-1 text-[11px] font-semibold border transition-all cursor-pointer ${
+                      className={`rounded-lg px-3 py-1.5 text-[13px] font-semibold border transition-all cursor-pointer ${
                         active
                           ? 'bg-sky-50 border-sky-400 text-sky-900 shadow-xs'
-                          : 'bg-white border-slate-200 text-slate-600 hover:text-slate-900 hover:border-slate-300'
+                          : 'bg-white border-slate-200 text-slate-700 hover:text-slate-900 hover:border-slate-300'
                       }`}
                     >
                       {area.name}
@@ -790,23 +790,23 @@ const EngineeringCommandCard = ({
                 })}
               </div>
 
-              <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white border border-slate-200 px-3 py-2 shadow-2xs">
-                <div className="flex items-center gap-3">
+              <div className="mt-3 flex flex-wrap items-center justify-between gap-3 rounded-xl bg-white border border-slate-200 px-3.5 py-2.5 shadow-2xs">
+                <div className="flex items-center gap-3.5">
                   <div>
-                    <div className="text-[9.5px] font-mono uppercase tracking-wider text-slate-400">
+                    <div className="text-[11px] font-mono uppercase tracking-wider text-slate-500">
                       Est. Arrival
                     </div>
-                    <div className="font-mono text-sm font-bold text-slate-900">
+                    <div className="font-mono text-sm sm:text-[15px] font-bold text-slate-900">
                       {selectedArea.eta}
                     </div>
                   </div>
-                  <div className="h-6 w-px bg-slate-200" />
+                  <div className="h-7 w-px bg-slate-200" />
                   <div>
-                    <div className="text-[9.5px] font-mono uppercase tracking-wider text-slate-400">
+                    <div className="text-[11px] font-mono uppercase tracking-wider text-slate-500">
                       Local Van Status
                     </div>
-                    <div className="flex items-center gap-1.5 text-xs font-semibold text-emerald-700">
-                      <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                    <div className="flex items-center gap-1.5 text-[13px] sm:text-sm font-semibold text-emerald-700">
+                      <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse shrink-0" />
                       {selectedArea.engineers}
                     </div>
                   </div>
@@ -815,27 +815,27 @@ const EngineeringCommandCard = ({
                 <button
                   type="button"
                   onClick={() => onBookInArea(selectedArea)}
-                  className="inline-flex items-center gap-1 rounded-lg bg-orange-50 hover:bg-orange-600 border border-orange-200 hover:border-orange-600 px-3 py-1.5 text-[11px] font-bold text-orange-700 hover:text-white transition-all cursor-pointer"
+                  className="inline-flex items-center gap-1 rounded-lg bg-orange-50 hover:bg-orange-600 border border-orange-200 hover:border-orange-600 px-3.5 py-1.5 text-[13px] font-bold text-orange-700 hover:text-white transition-all cursor-pointer"
                 >
                   <span>Book in {selectedArea.name.split(' ')[0]}</span>
-                  <ArrowUpRight className="w-3.5 h-3.5" />
+                  <ArrowUpRight className="w-4 h-4" />
                 </button>
               </div>
             </div>
 
             {/* MODULE C: MODERNIZED LIVE WHATSAPP DISPATCH PREVIEW */}
-            <div className="rounded-2xl bg-gradient-to-br from-emerald-50/75 via-white to-sky-50/40 border border-emerald-200/80 p-3.5">
-              <div className="flex items-center justify-between gap-2 mb-2">
-                <div className="flex items-center gap-2">
-                  <div className="flex h-7 w-7 items-center justify-center rounded-full bg-emerald-100 border border-emerald-300 text-emerald-700">
-                    <MessageCircle className="w-3.5 h-3.5" />
+            <div className="rounded-2xl bg-gradient-to-br from-emerald-50/75 via-white to-sky-50/40 border border-emerald-200/80 p-3.5 sm:p-4">
+              <div className="flex items-center justify-between gap-2 mb-2.5">
+                <div className="flex items-center gap-2.5">
+                  <div className="flex h-8 w-8 items-center justify-center rounded-full bg-emerald-100 border border-emerald-300 text-emerald-700 shrink-0">
+                    <MessageCircle className="w-4 h-4" />
                   </div>
                   <div className="leading-tight">
-                    <div className="text-xs font-bold text-slate-900">
+                    <div className="text-sm font-bold text-slate-900">
                       A.S. Plumbing Dispatch
                     </div>
-                    <div className="text-[10px] font-medium text-emerald-700 flex items-center gap-1">
-                      <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+                    <div className="text-xs font-medium text-emerald-700 flex items-center gap-1.5 mt-0.5">
+                      <span className="h-2 w-2 rounded-full bg-emerald-500 shrink-0" />
                       Online now · Replies in ~2 mins
                     </div>
                   </div>
@@ -843,23 +843,23 @@ const EngineeringCommandCard = ({
                 <button
                   type="button"
                   onClick={replayWhatsApp}
-                  className="font-mono text-[10px] font-semibold text-slate-500 hover:text-emerald-700 transition-colors cursor-pointer"
+                  className="font-mono text-xs font-semibold text-slate-500 hover:text-emerald-700 transition-colors cursor-pointer"
                 >
                   Replay
                 </button>
               </div>
 
-              <div className="space-y-2 min-h-[78px]">
+              <div className="space-y-2 min-h-[88px]">
                 <AnimatePresence>
                   {chatStep >= 1 && (
                     <motion.div
                       initial={{ opacity: 0, x: 14, scale: 0.96 }}
                       animate={{ opacity: 1, x: 0, scale: 1 }}
                       transition={{ duration: 0.3 }}
-                      className="ml-auto max-w-[85%] rounded-2xl rounded-tr-sm bg-sky-50 border border-sky-200 px-3 py-1.5 text-[11.5px] text-slate-800 shadow-2xs"
+                      className="ml-auto max-w-[88%] rounded-2xl rounded-tr-sm bg-sky-50 border border-sky-200 px-3.5 py-2 text-[13.5px] text-slate-800 shadow-2xs"
                     >
                       Hi, I need a quote to replace my boiler.
-                      <span className="ml-2 font-mono text-[9px] text-sky-700">
+                      <span className="ml-2 font-mono text-[11px] text-sky-700 whitespace-nowrap">
                         3:40 PM ✓✓
                       </span>
                     </motion.div>
@@ -889,10 +889,10 @@ const EngineeringCommandCard = ({
                       initial={{ opacity: 0, x: -14, scale: 0.96 }}
                       animate={{ opacity: 1, x: 0, scale: 1 }}
                       transition={{ duration: 0.35 }}
-                      className="mr-auto max-w-[92%] rounded-2xl rounded-tl-sm bg-white border border-emerald-200 px-3 py-1.5 text-[11.5px] text-slate-800 leading-relaxed shadow-2xs"
+                      className="mr-auto max-w-[94%] rounded-2xl rounded-tl-sm bg-white border border-emerald-200 px-3.5 py-2 text-[13.5px] text-slate-800 leading-relaxed shadow-2xs"
                     >
                       No worries! Calling you now to arrange a free survey &amp; fixed written quote.
-                      <span className="ml-2 font-mono text-[9px] font-semibold text-emerald-700">
+                      <span className="ml-2 font-mono text-[11px] font-semibold text-emerald-700 whitespace-nowrap">
                         3:41 PM
                       </span>
                     </motion.div>
@@ -900,14 +900,14 @@ const EngineeringCommandCard = ({
                 </AnimatePresence>
               </div>
 
-              <div className="mt-2 pt-2 border-t border-emerald-200/70 flex items-center justify-between gap-2">
-                <span className="font-mono text-[10px] text-slate-500">
-                  Direct to local Gas Safe engineer
+              <div className="mt-2.5 pt-2.5 border-t border-emerald-200/70 flex flex-wrap items-center justify-between gap-2">
+                <span className="font-mono text-xs text-slate-500">
+                  Direct to Gas Safe engineer
                 </span>
                 <button
                   type="button"
                   onClick={onOpenWhatsApp}
-                  className="inline-flex items-center gap-1.5 rounded-full bg-emerald-600 hover:bg-emerald-700 px-3.5 py-1 text-[11px] font-bold text-white shadow-xs transition-all cursor-pointer"
+                  className="inline-flex items-center gap-1.5 rounded-full bg-emerald-600 hover:bg-emerald-700 px-4 py-1.5 text-[13px] font-bold text-white shadow-xs transition-all cursor-pointer"
                 >
                   <Send className="w-3 h-3" />
                   <span>Message on WhatsApp</span>
@@ -1802,7 +1802,7 @@ export function ASPlumbingHero({
           TOP ENGINEERING STATUS BAR (LIGHT THEME)
       ==================================================================== */}
       <div className="relative z-40 border-b border-slate-200/90 bg-white/90 backdrop-blur-md">
-        <div className="mx-auto max-w-[1380px] px-3 sm:px-6 lg:px-8 py-1.5 sm:py-2 flex items-center justify-between gap-2 sm:gap-x-5 text-[10.5px] sm:text-[11px]">
+        <div className="mx-auto max-w-[1380px] px-3 sm:px-6 lg:px-8 py-1.5 sm:py-2 flex items-center justify-between gap-2 sm:gap-x-5 text-[11.5px] sm:text-xs">
           <div className="flex items-center gap-x-3 sm:gap-x-4 text-slate-700 min-w-0">
             <span className="hidden sm:inline-flex items-center gap-1.5 font-medium">
               <MapPin className="w-3.5 h-3.5 text-sky-600 shrink-0" />
@@ -1815,7 +1815,8 @@ export function ASPlumbingHero({
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
               </span>
-              <span className="truncate">24/7 Emergency Dispatch</span>
+              <span className="truncate">24/7 Dispatch</span>
+              <span className="hidden sm:inline">Online</span>
             </span>
           </div>
 
@@ -1823,9 +1824,9 @@ export function ASPlumbingHero({
             <button
               type="button"
               onClick={openGasSafe}
-              className="inline-flex items-center gap-1 sm:gap-1.5 rounded-md bg-amber-50 hover:bg-amber-100 border border-amber-300 px-2 sm:px-2.5 py-0.5 font-mono text-[10px] sm:text-[10.5px] font-bold text-amber-900 whitespace-nowrap transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1 sm:gap-1.5 rounded-md bg-amber-50 hover:bg-amber-100 border border-amber-300 px-2 sm:px-2.5 py-0.5 font-mono text-[11px] sm:text-xs font-bold text-amber-900 whitespace-nowrap transition-colors cursor-pointer"
             >
-              <ShieldCheck className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-amber-600 shrink-0" />
+              <ShieldCheck className="w-3.5 h-3.5 text-amber-600 shrink-0" />
               <span>GAS SAFE #{HERO_BUSINESS_INFO.gasSafeId}</span>
             </button>
 
@@ -1890,7 +1891,7 @@ export function ASPlumbingHero({
                           setServicesMegaOpen((prev) => !prev);
                         }}
                         aria-expanded={servicesMegaOpen}
-                        className="relative inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold text-slate-700 hover:text-slate-950 transition-colors cursor-pointer"
+                        className="relative inline-flex items-center gap-1.5 px-3.5 py-2 text-[13px] font-bold text-slate-700 hover:text-slate-950 transition-colors cursor-pointer"
                       >
                         {isHighlighted && (
                           <motion.span
@@ -2011,7 +2012,7 @@ export function ASPlumbingHero({
                     type="button"
                     onMouseEnter={() => setHoveredNav(item.label)}
                     onClick={() => handleNavClick(item)}
-                    className="relative px-3.5 py-2 text-xs font-bold text-slate-700 hover:text-slate-950 transition-colors cursor-pointer"
+                    className="relative px-3.5 py-2 text-[13px] font-bold text-slate-700 hover:text-slate-950 transition-colors cursor-pointer"
                   >
                     {isHighlighted && (
                       <motion.span
@@ -2031,7 +2032,7 @@ export function ASPlumbingHero({
               <a
                 href={HERO_BUSINESS_INFO.phoneHref}
                 aria-label={`Call ${HERO_BUSINESS_INFO.phoneDisplay}`}
-                className="relative overflow-hidden inline-flex items-center gap-1.5 sm:gap-2 rounded-full bg-gradient-to-r from-sky-50 via-white to-orange-50 border border-sky-300 hover:border-orange-400 px-3 sm:px-4 py-2 text-[11px] sm:text-xs font-mono font-bold text-slate-900 whitespace-nowrap shrink-0 shadow-sm transition-all"
+                className="relative overflow-hidden inline-flex items-center gap-1.5 sm:gap-2 rounded-full bg-gradient-to-r from-sky-50 via-white to-orange-50 border border-sky-300 hover:border-orange-400 px-3 sm:px-4 py-2 text-xs sm:text-sm font-mono font-bold text-slate-900 whitespace-nowrap shrink-0 shadow-sm transition-all"
               >
                 <span
                   aria-hidden="true"
@@ -2138,9 +2139,9 @@ export function ASPlumbingHero({
                 aria-hidden="true"
                 className="animate-shimmer pointer-events-none absolute inset-y-0 w-14 bg-gradient-to-r from-transparent via-amber-200/55 to-transparent"
               />
-              <Award className="relative z-10 w-3.5 h-3.5 text-amber-600 shrink-0" />
-              <span className="relative z-10 font-mono text-[10.5px] sm:text-[11px] font-bold text-slate-800">
-                Gas Safe Registered #{HERO_BUSINESS_INFO.gasSafeId} • 15+ Years West Yorkshire
+              <Award className="relative z-10 w-4 h-4 text-amber-600 shrink-0" />
+              <span className="relative z-10 font-mono text-xs sm:text-[13px] font-bold text-slate-800">
+                Gas Safe #{HERO_BUSINESS_INFO.gasSafeId} • 15+ Yrs West Yorkshire
               </span>
               <ArrowUpRight className="relative z-10 w-3 h-3 text-slate-400 group-hover:text-amber-700 transition-colors" />
             </motion.button>
@@ -2183,7 +2184,7 @@ export function ASPlumbingHero({
               transition={{ duration: 0.65, delay: 0.18 }}
               className="mt-6 w-full sm:w-auto"
             >
-              <div className="text-[10.5px] font-mono font-bold uppercase tracking-[0.14em] text-slate-500 mb-2">
+              <div className="text-xs font-mono font-bold uppercase tracking-[0.12em] text-slate-500 mb-2">
                 Select Service Mode — Live Diagnostics
               </div>
               <div className="inline-grid grid-cols-3 gap-1 w-full sm:w-auto rounded-2xl bg-white/90 border border-slate-200 p-1.5 shadow-sm backdrop-blur-xl">
@@ -2195,8 +2196,8 @@ export function ASPlumbingHero({
                       key={m.id}
                       type="button"
                       onClick={() => setModeKey(m.id)}
-                      className={`relative inline-flex items-center justify-center gap-1.5 rounded-xl px-2.5 sm:px-4 py-2 text-[11.5px] sm:text-xs font-bold transition-colors cursor-pointer ${
-                        active ? 'text-slate-950' : 'text-slate-500 hover:text-slate-800'
+                      className={`relative inline-flex items-center justify-center gap-1.5 rounded-xl px-2.5 sm:px-4 py-2.5 text-[13px] sm:text-sm font-bold transition-colors cursor-pointer ${
+                        active ? 'text-slate-950' : 'text-slate-600 hover:text-slate-900'
                       }`}
                     >
                       {active && (
@@ -2212,7 +2213,7 @@ export function ASPlumbingHero({
                         />
                       )}
                       <Icon
-                        className="relative z-10 w-3.5 h-3.5 shrink-0"
+                        className="relative z-10 w-4 h-4 shrink-0"
                         style={{ color: active ? m.accentHex : undefined }}
                       />
                       <span className="relative z-10 hidden sm:inline whitespace-nowrap">
@@ -2233,16 +2234,16 @@ export function ASPlumbingHero({
                   className="absolute inset-[-110%] animate-border-beam opacity-85 transition-all duration-500"
                   style={{ background: activeMode.beamGradient }}
                 />
-                <div className="relative rounded-[20.5px] bg-white/95 backdrop-blur-xl p-2.5 space-y-2">
-                  <div className="flex items-center justify-between gap-2 px-1">
-                    <span className="inline-flex items-center gap-1.5 font-mono text-[10px] font-bold uppercase tracking-wider text-slate-600">
+                <div className="relative rounded-[20.5px] bg-white/95 backdrop-blur-xl p-2.5 sm:p-3 space-y-2.5">
+                  <div className="flex flex-wrap items-center justify-between gap-2 px-1">
+                    <span className="inline-flex items-center gap-1.5 font-mono text-[11px] font-bold uppercase tracking-wider text-slate-600">
                       <span
                         className="h-2 w-2 rounded-full"
                         style={{ backgroundColor: activeMode.accentHex }}
                       />
                       {activeMode.telemetryBadge}
                     </span>
-                    <span className="font-mono text-[10px] font-semibold text-sky-700 bg-sky-50 border border-sky-200 px-2 py-0.5 rounded-full truncate">
+                    <span className="font-mono text-[11px] font-semibold text-sky-700 bg-sky-50 border border-sky-200 px-2.5 py-0.5 rounded-full">
                       {activeMode.statusText}
                     </span>
                   </div>
@@ -2287,10 +2288,10 @@ export function ASPlumbingHero({
                   <Phone className="w-4 h-4" />
                 </div>
                 <div className="flex flex-col leading-tight">
-                  <span className="font-mono text-xs sm:text-sm font-bold text-slate-900">
+                  <span className="font-mono text-sm font-bold text-slate-900">
                     Call {HERO_BUSINESS_INFO.phoneDisplay}
                   </span>
-                  <span className="text-[10px] text-emerald-700 font-semibold">
+                  <span className="text-xs text-emerald-700 font-semibold">
                     Direct to Engineer • 24/7
                   </span>
                 </div>
@@ -2345,10 +2346,10 @@ export function ASPlumbingHero({
                   key={stat.label}
                   className="rounded-2xl bg-white/90 backdrop-blur-md border border-slate-200/90 px-3.5 py-3 shadow-xs"
                 >
-                  <div className="font-mono text-lg sm:text-xl font-extrabold text-slate-900 leading-none">
+                  <div className="font-mono text-xl sm:text-2xl font-extrabold text-slate-900 leading-none">
                     {stat.content}
                   </div>
-                  <div className="mt-1.5 text-[11px] text-slate-500 font-semibold">
+                  <div className="mt-1.5 text-xs sm:text-[13px] text-slate-600 font-semibold">
                     {stat.label}
                   </div>
                 </div>
@@ -2381,20 +2382,20 @@ export function ASPlumbingHero({
         <section aria-label="Quick Service Selector" className="mt-12 sm:mt-16">
           <div className="flex flex-wrap items-end justify-between gap-3 mb-4">
             <div>
-              <span className="font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-sky-600">
+              <span className="font-mono text-xs font-bold uppercase tracking-[0.14em] text-sky-600">
                 Rapid Triage · Select Your Requirement
               </span>
-              <h2 className="mt-1 text-lg sm:text-xl font-extrabold text-slate-900">
+              <h2 className="mt-1 text-xl sm:text-2xl font-extrabold text-slate-900">
                 Direct West Yorkshire Plumbing &amp; Heating Services
               </h2>
             </div>
             <button
               type="button"
               onClick={() => scrollToSection('services', 'Services')}
-              className="inline-flex items-center gap-1.5 text-xs font-bold text-sky-700 hover:text-orange-600 transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 text-sm font-bold text-sky-700 hover:text-orange-600 transition-colors cursor-pointer"
             >
               <span>Explore All 9 Services &amp; Pricing</span>
-              <ArrowRight className="w-3.5 h-3.5" />
+              <ArrowRight className="w-4 h-4" />
             </button>
           </div>
 
@@ -2426,10 +2427,10 @@ export function ASPlumbingHero({
                   </div>
 
                   <div className="mt-3">
-                    <div className="text-xs font-bold text-slate-900 leading-snug">
+                    <div className="text-sm font-bold text-slate-900 leading-snug">
                       {svc.name}
                     </div>
-                    <div className="mt-1 font-mono text-[9.5px] font-medium text-slate-500 group-hover:text-sky-700 transition-colors">
+                    <div className="mt-1 font-mono text-[11px] font-medium text-slate-500 group-hover:text-sky-700 transition-colors">
                       {svc.tag}
                     </div>
                   </div>
@@ -2446,7 +2447,7 @@ export function ASPlumbingHero({
           aria-label="Leading Boiler Brands Supported"
           className="mt-10 sm:mt-12 rounded-2xl bg-white/90 border border-slate-200/90 py-4 shadow-xs overflow-hidden"
         >
-          <div className="text-center font-mono text-[10px] sm:text-[10.5px] font-bold uppercase tracking-[0.2em] text-slate-500 mb-3.5 px-4">
+          <div className="text-center font-mono text-xs font-bold uppercase tracking-[0.16em] text-slate-500 mb-3.5 px-4">
             We Install, Service &amp; Repair All Leading Boiler &amp; Heating Brands
           </div>
 
@@ -2471,10 +2472,10 @@ export function ASPlumbingHero({
                     alt={brand.name}
                     className="h-5 w-auto max-w-[74px] object-contain"
                   />
-                  <span className="text-xs sm:text-sm font-bold tracking-tight text-slate-800">
+                  <span className="text-sm sm:text-base font-bold tracking-tight text-slate-800">
                     {brand.name}
                   </span>
-                  <span className="font-mono text-[9.5px] text-slate-500 border-l border-slate-200 pl-2">
+                  <span className="font-mono text-xs text-slate-500 border-l border-slate-200 pl-2">
                     {brand.tag}
                   </span>
                 </div>

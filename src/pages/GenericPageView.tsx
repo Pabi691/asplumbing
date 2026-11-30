@@ -67,7 +67,7 @@ export function GenericPageView({
         <div className="mx-auto max-w-[1380px] px-4 sm:px-6 lg:px-8">
           <nav
             aria-label="Breadcrumb"
-            className="flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-500 mb-4"
+            className="flex flex-wrap items-center gap-2 text-[13px] font-semibold text-slate-500 mb-4"
           >
             <Link to="/" className="inline-flex items-center gap-1 hover:text-sky-700">
               <Home className="w-3.5 h-3.5" /> Home
@@ -97,7 +97,7 @@ export function GenericPageView({
               <button
                 type="button"
                 onClick={onOpenGasSafe}
-                className="inline-flex items-center gap-1.5 rounded-full bg-amber-50 border border-amber-300 px-3 py-1 font-mono text-[10.5px] font-bold text-amber-900 cursor-pointer"
+                className="inline-flex items-center gap-1.5 rounded-full bg-amber-50 border border-amber-300 px-3 py-1 font-mono text-[13px] font-bold text-amber-900 cursor-pointer"
               >
                 <ShieldCheck className="w-3.5 h-3.5 text-amber-600" />
                 Gas Safe #{BUSINESS_INFO.gasSafeId} · West Yorkshire
@@ -211,7 +211,7 @@ export function GenericPageView({
             {/* Child Pages if Area Landing Page */}
             {childPages.length > 0 && (
               <div className="rounded-3xl bg-white border border-slate-200/90 p-6 sm:p-8 shadow-xs">
-                <div className="font-mono text-[10.5px] font-bold uppercase tracking-wider text-sky-700 mb-3">
+                <div className="font-mono text-xs font-bold uppercase tracking-wider text-sky-700 mb-3">
                   Local Services in {page.title}
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -233,7 +233,7 @@ export function GenericPageView({
           {/* Sticky Sidebar */}
           <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
             <div className="rounded-3xl bg-white border border-slate-200 p-6 shadow-sm">
-              <div className="font-mono text-[10.5px] font-bold uppercase tracking-wider text-orange-600">
+              <div className="font-mono text-xs font-bold uppercase tracking-wider text-orange-600">
                 17 Thornleigh, Dewsbury WF12 9LB
               </div>
               <h3 className="mt-1.5 text-xl font-extrabold text-slate-900">
@@ -253,7 +253,7 @@ export function GenericPageView({
                       matchingArea?.postcode || ''
                     )
                   }
-                  className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-orange-600 to-amber-500 px-5 py-3 text-xs font-bold text-white shadow-sm hover:brightness-105 cursor-pointer"
+                  className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-orange-600 to-amber-500 px-5 py-3 text-sm font-bold text-white shadow-sm hover:brightness-105 cursor-pointer"
                 >
                   <span>Instant Fixed Quote</span>
                   <ArrowRight className="w-4 h-4" />
@@ -269,7 +269,7 @@ export function GenericPageView({
             </div>
 
             <div className="rounded-3xl bg-white border border-slate-200 p-6 shadow-xs">
-              <div className="font-mono text-[10.5px] font-bold uppercase tracking-wider text-sky-700 mb-3">
+              <div className="font-mono text-xs font-bold uppercase tracking-wider text-sky-700 mb-3">
                 All 9 Services
               </div>
               <ul className="space-y-2">
@@ -292,7 +292,7 @@ export function GenericPageView({
             </div>
 
             <div className="rounded-3xl bg-white border border-slate-200 p-6 shadow-xs">
-              <div className="font-mono text-[10.5px] font-bold uppercase tracking-wider text-sky-700 mb-3">
+              <div className="font-mono text-xs font-bold uppercase tracking-wider text-sky-700 mb-3">
                 West Yorkshire Areas
               </div>
               <div className="flex flex-wrap gap-2">

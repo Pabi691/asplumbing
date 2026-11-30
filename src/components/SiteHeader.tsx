@@ -80,7 +80,7 @@ export function SiteHeader({ onOpenGasSafe, onOpenQuote }: SiteHeaderProps) {
     <>
       {/* TOP ENGINEERING STATUS BAR */}
       <div className="relative z-40 border-b border-slate-200/90 bg-white/95 backdrop-blur-md">
-        <div className="mx-auto max-w-[1380px] px-3 sm:px-6 lg:px-8 py-1.5 sm:py-2 flex items-center justify-between gap-2 sm:gap-x-5 text-[10.5px] sm:text-[11px]">
+        <div className="mx-auto max-w-[1380px] px-3 sm:px-6 lg:px-8 py-1.5 sm:py-2 flex items-center justify-between gap-2 sm:gap-x-5 text-[11.5px] sm:text-xs">
           <div className="flex items-center gap-x-3 sm:gap-x-4 text-slate-700 min-w-0">
             <span className="hidden sm:inline-flex items-center gap-1.5 font-medium">
               <MapPin className="w-3.5 h-3.5 text-sky-600 shrink-0" />
@@ -93,7 +93,8 @@ export function SiteHeader({ onOpenGasSafe, onOpenQuote }: SiteHeaderProps) {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
               </span>
-              <span className="truncate">24/7 Emergency Dispatch</span>
+              <span className="truncate">24/7 Dispatch</span>
+              <span className="hidden sm:inline">Online</span>
             </span>
           </div>
 
@@ -101,9 +102,9 @@ export function SiteHeader({ onOpenGasSafe, onOpenQuote }: SiteHeaderProps) {
             <button
               type="button"
               onClick={onOpenGasSafe}
-              className="inline-flex items-center gap-1 sm:gap-1.5 rounded-md bg-amber-50 hover:bg-amber-100 border border-amber-300 px-2 sm:px-2.5 py-0.5 font-mono text-[10px] sm:text-[10.5px] font-bold text-amber-900 whitespace-nowrap transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1 sm:gap-1.5 rounded-md bg-amber-50 hover:bg-amber-100 border border-amber-300 px-2 sm:px-2.5 py-0.5 font-mono text-[11px] sm:text-xs font-bold text-amber-900 whitespace-nowrap transition-colors cursor-pointer"
             >
-              <ShieldCheck className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-amber-600 shrink-0" />
+              <ShieldCheck className="w-3.5 h-3.5 text-amber-600 shrink-0" />
               <span>GAS SAFE #{BUSINESS_INFO.gasSafeId}</span>
             </button>
 
@@ -154,7 +155,7 @@ export function SiteHeader({ onOpenGasSafe, onOpenQuote }: SiteHeaderProps) {
                         onMouseEnter={() => setHoveredNav(item.label)}
                         onClick={() => setServicesMegaOpen((prev) => !prev)}
                         aria-expanded={servicesMegaOpen}
-                        className="relative inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-bold text-slate-700 hover:text-slate-950 transition-colors cursor-pointer"
+                        className="relative inline-flex items-center gap-1.5 px-3.5 py-2 text-[13px] font-bold text-slate-700 hover:text-slate-950 transition-colors cursor-pointer"
                       >
                         {isHighlighted && (
                           <motion.span
@@ -246,7 +247,7 @@ export function SiteHeader({ onOpenGasSafe, onOpenQuote }: SiteHeaderProps) {
                     key={item.label}
                     to={item.to}
                     onMouseEnter={() => setHoveredNav(item.label)}
-                    className="relative px-3.5 py-2 text-xs font-bold text-slate-700 hover:text-slate-950 transition-colors"
+                    className="relative px-3.5 py-2 text-[13px] font-bold text-slate-700 hover:text-slate-950 transition-colors"
                   >
                     {isHighlighted && (
                       <motion.span
@@ -265,14 +266,14 @@ export function SiteHeader({ onOpenGasSafe, onOpenQuote }: SiteHeaderProps) {
               <button
                 type="button"
                 onClick={() => onOpenQuote()}
-                className="hidden md:inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-orange-600 to-amber-500 px-4 py-2 text-xs font-bold text-white shadow-xs hover:brightness-105 whitespace-nowrap shrink-0 transition-all cursor-pointer"
+                className="hidden md:inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-orange-600 to-amber-500 px-4 py-2 text-[13px] font-bold text-white shadow-xs hover:brightness-105 whitespace-nowrap shrink-0 transition-all cursor-pointer"
               >
                 Free Quote
               </button>
               <a
                 href={BUSINESS_INFO.phoneHref}
                 aria-label={`Call ${BUSINESS_INFO.phoneDisplay}`}
-                className="relative overflow-hidden inline-flex items-center gap-1.5 sm:gap-2 rounded-full bg-gradient-to-r from-sky-50 via-white to-orange-50 border border-sky-300 hover:border-orange-400 px-3 sm:px-4 py-2 text-[11px] sm:text-xs font-mono font-bold text-slate-900 whitespace-nowrap shrink-0 shadow-sm transition-all"
+                className="relative overflow-hidden inline-flex items-center gap-1.5 sm:gap-2 rounded-full bg-gradient-to-r from-sky-50 via-white to-orange-50 border border-sky-300 hover:border-orange-400 px-3 sm:px-4 py-2 text-xs sm:text-sm font-mono font-bold text-slate-900 whitespace-nowrap shrink-0 shadow-sm transition-all"
               >
                 <span
                   aria-hidden="true"
