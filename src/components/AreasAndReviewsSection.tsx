@@ -73,7 +73,7 @@ export function AreasAndReviewsSection({ onOpenQuote }: AreasAndReviewsSectionPr
               <h2 className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">
                 Areas We Cover Across West Yorkshire
               </h2>
-              <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
+              <p className="mt-3 text-base sm:text-lg text-slate-600 leading-relaxed">
                 Being genuinely local means shorter journeys to emergencies, knowing which merchants
                 stock parts late on a Friday, and engineers who know every Yorkshire house type.
               </p>
@@ -203,7 +203,7 @@ export function AreasAndReviewsSection({ onOpenQuote }: AreasAndReviewsSectionPr
                     </span>
                   </div>
 
-                  <p className="mt-3 text-sm text-slate-700 leading-relaxed">
+                  <p className="mt-3 text-base text-slate-700 leading-relaxed">
                     {activeArea.localNote}
                   </p>
 
@@ -266,7 +266,7 @@ export function AreasAndReviewsSection({ onOpenQuote }: AreasAndReviewsSectionPr
             <div className="font-mono text-[10.5px] font-bold uppercase tracking-[0.16em] text-sky-700 mb-2">
               Also Regularly Covering Surrounding Towns
             </div>
-            <p className="text-xs sm:text-sm text-slate-600 max-w-2xl mx-auto mb-5">
+            <p className="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto mb-5 leading-relaxed">
               Not sure if we cover your street? Ring {BUSINESS_INFO.phoneDisplay} and we will tell
               you in ten seconds — we would rather tell you honestly than leave you waiting.
             </p>
@@ -332,7 +332,7 @@ export function AreasAndReviewsSection({ onOpenQuote }: AreasAndReviewsSectionPr
                     </div>
                     <Quote className="w-5 h-5 text-sky-200" />
                   </div>
-                  <p className="text-sm text-slate-700 leading-relaxed">
+                  <p className="text-base text-slate-700 leading-relaxed">
                     &ldquo;{t.quote}&rdquo;
                   </p>
                 </div>

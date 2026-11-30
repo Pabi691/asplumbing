@@ -73,7 +73,7 @@ export function BlogArchivePage() {
               <h1 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900">
                 Plumbing &amp; Heating Knowledge Base
               </h1>
-              <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
+              <p className="mt-3 text-base sm:text-lg text-slate-600 leading-relaxed">
                 Every guide from our West Yorkshire archive — covering boiler troubleshooting,
                 CP12 rules, winter frost checks, and heating upgrades across Dewsbury, Wakefield,
                 Huddersfield, Bradford, and Halifax.
@@ -162,7 +162,7 @@ export function BlogArchivePage() {
                     <h2 className="text-base sm:text-lg font-extrabold text-slate-900 group-hover:text-sky-700 transition-colors leading-snug line-clamp-2">
                       <Link to={post.path}>{post.title}</Link>
                     </h2>
-                    <p className="mt-2.5 text-xs sm:text-sm text-slate-600 leading-relaxed line-clamp-3">
+                    <p className="mt-2.5 text-sm sm:text-base text-slate-600 leading-relaxed line-clamp-3">
                       {post.excerpt}
                     </p>
                   </div>

@@ -82,7 +82,7 @@ export function GuidesAndFaqSection({ onOpenQuote }: GuidesAndFaqSectionProps) {
               <h2 className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">
                 Got Questions? Ask Us Directly
               </h2>
-              <p className="mt-2.5 text-sm sm:text-base text-slate-600 leading-relaxed">
+              <p className="mt-2.5 text-base sm:text-lg text-slate-600 leading-relaxed">
                 Plumbing and boiler issues can be stressful — especially when you are unsure of the
                 cause or cost. Here are straight answers to the most common questions we get asked.
               </p>
@@ -124,7 +124,7 @@ export function GuidesAndFaqSection({ onOpenQuote }: GuidesAndFaqSectionProps) {
                             transition={{ duration: 0.22 }}
                             className="overflow-hidden"
                           >
-                            <div className="px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            <div className="px-5 pb-4 text-sm sm:text-base text-slate-600 leading-relaxed">
                               {faq.answer}
                             </div>
                           </motion.div>
@@ -153,7 +153,7 @@ export function GuidesAndFaqSection({ onOpenQuote }: GuidesAndFaqSectionProps) {
               <h2 className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">
                 Practical Advice for Homeowners &amp; Landlords
               </h2>
-              <p className="mt-2.5 text-sm sm:text-base text-slate-600">
+              <p className="mt-2.5 text-base sm:text-lg text-slate-600 leading-relaxed">
                 Written from real callouts across Dewsbury, Wakefield, Huddersfield &amp; Bradford —
                 checks you can try safely and when to call a Gas Safe engineer.
               </p>
@@ -195,7 +195,7 @@ export function GuidesAndFaqSection({ onOpenQuote }: GuidesAndFaqSectionProps) {
                     <h3 className="text-base sm:text-lg font-extrabold text-slate-900 group-hover:text-sky-700 transition-colors leading-snug line-clamp-2">
                       {post.title}
                     </h3>
-                    <p className="mt-2.5 text-xs sm:text-sm text-slate-600 leading-relaxed line-clamp-3">
+                    <p className="mt-2.5 text-sm sm:text-base text-slate-600 leading-relaxed line-clamp-3">
                       {post.excerpt}
                     </p>
                   </div>
@@ -275,7 +275,7 @@ export function GuidesAndFaqSection({ onOpenQuote }: GuidesAndFaqSectionProps) {
                   {activePost.title}
                 </h3>
 
-                <div className="mt-5 space-y-3 text-sm text-slate-700 leading-relaxed">
+                <div className="mt-5 space-y-3.5 text-base text-slate-700 leading-[1.75]">
                   {activePost.blocks.map((block, bIdx) => {
                     if (block.tag === 'h2') {
                       return (

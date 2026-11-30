@@ -69,7 +69,7 @@ export function BlogPostPage({ post, onOpenQuote }: BlogPostPageProps) {
               />
             </div>
 
-            <div className="space-y-4 text-sm sm:text-base text-slate-700 leading-relaxed">
+            <div className="space-y-4 text-base sm:text-[17px] text-slate-700 leading-[1.75]">
               {post.blocks.map((block, idx) => {
                 if (block.tag === 'h1' || block.tag === 'h2') {
                   return (
@@ -123,7 +123,7 @@ export function BlogPostPage({ post, onOpenQuote }: BlogPostPageProps) {
               <h3 className="mt-1.5 text-xl font-extrabold text-slate-900">
                 Need Help With Your Boiler or Heating?
               </h3>
-              <p className="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
+              <p className="mt-2 text-sm sm:text-[15px] text-slate-600 leading-relaxed">
                 Speak directly with Mr. Mullah (Gas Safe #{BUSINESS_INFO.gasSafeId}) serving
                 Dewsbury, Wakefield, Huddersfield, Bradford &amp; Halifax.
               </p>

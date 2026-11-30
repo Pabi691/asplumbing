@@ -71,7 +71,7 @@ export function ContactAndFooter({
                 <h2 className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">
                   Get In Touch For A Free Quote Or 24/7 Dispatch
                 </h2>
-                <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
+                <p className="mt-3 text-base sm:text-lg text-slate-600 leading-relaxed">
                   Ring us on{' '}
                   <a href={BUSINESS_INFO.phoneHref} className="font-bold text-slate-900 underline decoration-orange-400">
                     {BUSINESS_INFO.phoneDisplay}
@@ -221,7 +221,7 @@ export function ContactAndFooter({
                     <h4 className="mt-3 text-lg font-extrabold text-slate-900">
                       Thank you{name ? `, ${name}` : ''}! Request Logged ({submittedRef})
                     </h4>
-                    <p className="mt-2 text-sm text-slate-600">
+                    <p className="mt-2 text-base text-slate-600 leading-relaxed">
                       We have prepared your enquiry for{' '}
                       <strong>
                         {SERVICES_CATALOG.find((s) => s.id === service)?.name}
@@ -390,7 +390,7 @@ export function ContactAndFooter({
                 className="h-10 w-auto object-contain"
               />
             </Link>
-            <p className="mt-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
+            <p className="mt-4 text-sm sm:text-[15px] text-slate-600 leading-relaxed">
               A.S. Plumbing &amp; Heating Engineers — Gas Safe registered (#{BUSINESS_INFO.gasSafeId})
               and G3 qualified specialists serving Dewsbury &amp; West Yorkshire for over 15 years.
             </p>

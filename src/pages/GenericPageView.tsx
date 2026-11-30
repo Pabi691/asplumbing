@@ -108,7 +108,7 @@ export function GenericPageView({
               </h1>
 
               {page.seoDescription && (
-                <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl">
+                <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
                   {page.seoDescription}
                 </p>
               )}
@@ -164,7 +164,7 @@ export function GenericPageView({
         <div className="mx-auto max-w-[1380px] px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           {/* Extracted Page Blocks */}
           <div className="lg:col-span-8 space-y-6">
-            <div className="rounded-3xl bg-white border border-slate-200/90 p-6 sm:p-10 shadow-xs space-y-4 text-sm sm:text-base text-slate-700 leading-relaxed">
+            <div className="rounded-3xl bg-white border border-slate-200/90 p-6 sm:p-10 shadow-xs space-y-4 text-base sm:text-[17px] text-slate-700 leading-[1.75]">
               {page.blocks.length > 0 ? (
                 page.blocks.map((block, idx) => {
                   if (block.tag === 'h1' && idx === 0) return null;
@@ -239,7 +239,7 @@ export function GenericPageView({
               <h3 className="mt-1.5 text-xl font-extrabold text-slate-900">
                 Book a Gas Safe Engineer
               </h3>
-              <p className="mt-2 text-xs sm:text-sm text-slate-600">
+              <p className="mt-2 text-sm sm:text-[15px] text-slate-600 leading-relaxed">
                 Same-day repairs, fixed-price annual servicing, CP12 landlord certificates, and free
                 boiler installation surveys.
               </p>

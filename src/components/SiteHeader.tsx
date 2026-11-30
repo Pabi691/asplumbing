@@ -80,30 +80,30 @@ export function SiteHeader({ onOpenGasSafe, onOpenQuote }: SiteHeaderProps) {
     <>
       {/* TOP ENGINEERING STATUS BAR */}
       <div className="relative z-40 border-b border-slate-200/90 bg-white/95 backdrop-blur-md">
-        <div className="mx-auto max-w-[1380px] px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-x-5 gap-y-1.5 text-[11px]">
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-slate-700">
-            <span className="inline-flex items-center gap-1.5 font-medium">
+        <div className="mx-auto max-w-[1380px] px-3 sm:px-6 lg:px-8 py-1.5 sm:py-2 flex items-center justify-between gap-2 sm:gap-x-5 text-[10.5px] sm:text-[11px]">
+          <div className="flex items-center gap-x-3 sm:gap-x-4 text-slate-700 min-w-0">
+            <span className="hidden sm:inline-flex items-center gap-1.5 font-medium">
               <MapPin className="w-3.5 h-3.5 text-sky-600 shrink-0" />
               <span className="hidden md:inline">{BUSINESS_INFO.address}</span>
               <span className="md:hidden">Dewsbury WF12 9LB</span>
             </span>
             <span className="hidden sm:inline-block h-3 w-px bg-slate-200" />
-            <span className="inline-flex items-center gap-2 font-semibold text-emerald-700">
-              <span className="relative flex h-2 w-2">
+            <span className="inline-flex items-center gap-1.5 sm:gap-2 font-semibold text-emerald-700 truncate">
+              <span className="relative flex h-2 w-2 shrink-0">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
               </span>
-              <span>24/7 Emergency Dispatch Online</span>
+              <span className="truncate">24/7 Emergency Dispatch</span>
             </span>
           </div>
 
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+          <div className="flex items-center gap-x-2.5 sm:gap-x-4 shrink-0">
             <button
               type="button"
               onClick={onOpenGasSafe}
-              className="inline-flex items-center gap-1.5 rounded-md bg-amber-50 hover:bg-amber-100 border border-amber-300 px-2.5 py-0.5 font-mono text-[10.5px] font-bold text-amber-900 transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1 sm:gap-1.5 rounded-md bg-amber-50 hover:bg-amber-100 border border-amber-300 px-2 sm:px-2.5 py-0.5 font-mono text-[10px] sm:text-[10.5px] font-bold text-amber-900 whitespace-nowrap transition-colors cursor-pointer"
             >
-              <ShieldCheck className="w-3.5 h-3.5 text-amber-600" />
+              <ShieldCheck className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-amber-600 shrink-0" />
               <span>GAS SAFE #{BUSINESS_INFO.gasSafeId}</span>
             </button>
 
@@ -117,7 +117,7 @@ export function SiteHeader({ onOpenGasSafe, onOpenQuote }: SiteHeaderProps) {
 
             <a
               href={BUSINESS_INFO.phoneHref}
-              className="inline-flex items-center gap-1.5 font-mono font-bold text-slate-900 hover:text-orange-600 transition-colors"
+              className="hidden sm:inline-flex items-center gap-1.5 font-mono font-bold text-slate-900 hover:text-orange-600 whitespace-nowrap transition-colors"
             >
               <Phone className="w-3.5 h-3.5 text-orange-600" />
               <span>{BUSINESS_INFO.phoneDisplay}</span>
@@ -127,13 +127,13 @@ export function SiteHeader({ onOpenGasSafe, onOpenQuote }: SiteHeaderProps) {
       </div>
 
       {/* FLOATING LIGHT GLASS NAVBAR */}
-      <header className="sticky top-3 z-40 px-4 sm:px-6 lg:px-8 mt-3">
+      <header className="sticky top-2.5 sm:top-3 z-40 px-3 sm:px-6 lg:px-8 mt-2.5 sm:mt-3">
         <div className="mx-auto max-w-[1380px]">
           <nav
             aria-label="Primary Navigation"
-            className="flex items-center justify-between gap-4 rounded-2xl bg-white/90 backdrop-blur-xl border border-slate-200/90 px-3.5 sm:px-5 py-2.5 shadow-[0_18px_45px_-16px_rgba(15,23,42,0.14)]"
+            className="flex items-center justify-between gap-2 sm:gap-4 rounded-2xl bg-white/90 backdrop-blur-xl border border-slate-200/90 px-2.5 sm:px-5 py-2 sm:py-2.5 shadow-[0_18px_45px_-16px_rgba(15,23,42,0.14)]"
           >
-            <Link to="/" className="shrink-0">
+            <Link to="/" className="min-w-0 flex-1 xl:flex-initial">
               <ASBrandLogo />
             </Link>
 
@@ -227,7 +227,7 @@ export function SiteHeader({ onOpenGasSafe, onOpenQuote }: SiteHeaderProps) {
                                     <div className="mt-2 text-xs font-bold text-slate-900 group-hover:text-sky-700 transition-colors">
                                       {svc.name}
                                     </div>
-                                    <p className="mt-1 text-[11px] leading-snug text-slate-500 line-clamp-2">
+                                    <p className="mt-1 text-xs leading-snug text-slate-500 line-clamp-2">
                                       {svc.shortDesc}
                                     </p>
                                   </Link>
@@ -261,31 +261,35 @@ export function SiteHeader({ onOpenGasSafe, onOpenQuote }: SiteHeaderProps) {
               })}
             </div>
 
-            <div className="flex items-center gap-2.5">
+            <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
               <button
                 type="button"
                 onClick={() => onOpenQuote()}
-                className="hidden sm:inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-orange-600 to-amber-500 px-4 py-2 text-xs font-bold text-white shadow-xs hover:brightness-105 transition-all cursor-pointer"
+                className="hidden md:inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-orange-600 to-amber-500 px-4 py-2 text-xs font-bold text-white shadow-xs hover:brightness-105 whitespace-nowrap shrink-0 transition-all cursor-pointer"
               >
                 Free Quote
               </button>
               <a
                 href={BUSINESS_INFO.phoneHref}
-                className="relative overflow-hidden inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-sky-50 via-white to-orange-50 border border-sky-300 hover:border-orange-400 px-4 py-2 text-xs font-mono font-bold text-slate-900 shadow-sm transition-all"
+                aria-label={`Call ${BUSINESS_INFO.phoneDisplay}`}
+                className="relative overflow-hidden inline-flex items-center gap-1.5 sm:gap-2 rounded-full bg-gradient-to-r from-sky-50 via-white to-orange-50 border border-sky-300 hover:border-orange-400 px-3 sm:px-4 py-2 text-[11px] sm:text-xs font-mono font-bold text-slate-900 whitespace-nowrap shrink-0 shadow-sm transition-all"
               >
                 <span
                   aria-hidden="true"
                   className="animate-shimmer pointer-events-none absolute inset-y-0 w-12 bg-gradient-to-r from-transparent via-sky-200/55 to-transparent"
                 />
-                <Phone className="relative z-10 w-3.5 h-3.5 text-orange-600" />
-                <span className="relative z-10">{BUSINESS_INFO.phoneDisplay}</span>
+                <Phone className="relative z-10 w-3.5 h-3.5 text-orange-600 shrink-0" />
+                <span className="relative z-10 hidden sm:inline">
+                  {BUSINESS_INFO.phoneDisplay}
+                </span>
+                <span className="relative z-10 sm:hidden">Call</span>
               </a>
 
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen((prev) => !prev)}
                 aria-label="Toggle mobile navigation"
-                className="xl:hidden inline-flex h-9 w-9 items-center justify-center rounded-xl bg-slate-100 border border-slate-200 text-slate-700 hover:text-orange-600 transition-colors cursor-pointer"
+                className="xl:hidden shrink-0 inline-flex h-9 w-9 items-center justify-center rounded-xl bg-slate-100 border border-slate-200 text-slate-800 hover:text-orange-600 transition-colors cursor-pointer"
               >
                 {mobileMenuOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
               </button>

@@ -140,7 +140,7 @@ export function AboutAndProcessSection({
                 <h3 className="mt-1 text-base font-extrabold text-slate-900">
                   Owner-Led Accountability
                 </h3>
-                <p className="mt-1 text-xs text-slate-600 leading-relaxed">
+                <p className="mt-1 text-sm text-slate-600 leading-relaxed">
                   Qualified for all domestic natural gas appliances, unvented hot water pressure vessels (G3), and fully covered by public liability insurance.
                 </p>
               </div>
@@ -161,7 +161,7 @@ export function AboutAndProcessSection({
             <h2 className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">
               Why People Across West Yorkshire Call Us
             </h2>
-            <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
+            <p className="mt-3 text-base sm:text-lg text-slate-600 leading-relaxed">
               We are an owner-led plumbing and heating business based at 17 Thornleigh in Dewsbury.
               Most of our work comes from repeat customers and word-of-mouth recommendations because
               we turn up when we say we will and tell you honestly what needs doing.
@@ -180,10 +180,10 @@ export function AboutAndProcessSection({
                     >
                       <Icon className="w-5 h-5" />
                     </div>
-                    <h3 className="text-sm font-extrabold text-slate-900">
+                    <h3 className="text-base font-extrabold text-slate-900">
                       {p.title}
                     </h3>
-                    <p className="mt-1.5 text-xs text-slate-600 leading-relaxed">
+                    <p className="mt-1.5 text-sm text-slate-600 leading-relaxed">
                       {p.body}
                     </p>
                   </div>
@@ -205,10 +205,10 @@ export function AboutAndProcessSection({
                     loading="lazy"
                   />
                   <div>
-                    <div className="text-xs font-extrabold text-sky-700">
+                    <div className="text-sm font-extrabold text-sky-700">
                       {st.title}
                     </div>
-                    <p className="mt-0.5 text-[11px] text-slate-600 leading-snug">
+                    <p className="mt-0.5 text-xs sm:text-[13px] text-slate-600 leading-snug">
                       {st.desc}
                     </p>
                   </div>
@@ -218,10 +218,10 @@ export function AboutAndProcessSection({
 
             <div className="mt-6 rounded-2xl bg-gradient-to-r from-orange-50 via-amber-50/70 to-sky-50 border border-orange-200/80 p-5 flex flex-wrap items-center justify-between gap-4">
               <div>
-                <h3 className="text-sm sm:text-base font-extrabold text-slate-900">
+                <h3 className="text-base font-extrabold text-slate-900">
                   Round-the-clock for genuine emergencies
                 </h3>
-                <p className="mt-0.5 text-xs text-slate-600">
+                <p className="mt-0.5 text-sm text-slate-600">
                   Water coming through a ceiling or zero heating? Ring us directly at any hour.
                 </p>
               </div>
@@ -286,7 +286,7 @@ export function AboutAndProcessSection({
                 <h3 className="text-lg font-extrabold text-slate-900">
                   {step.title}
                 </h3>
-                <p className="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                <p className="mt-2 text-sm sm:text-base text-slate-600 leading-relaxed">
                   {step.desc}
                 </p>
               </motion.div>

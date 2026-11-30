@@ -83,7 +83,7 @@ export function ServicesSection({ onOpenQuote }: ServicesSectionProps) {
             <h2 className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">
               What We Do Across West Yorkshire
             </h2>
-            <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
+            <p className="mt-3 text-base sm:text-lg text-slate-600 leading-relaxed">
               Every job is carried out by Gas Safe registered engineers — from full A-rated boiler
               installations and G3 unvented cylinders to same-day breakdown repairs and CP12 certificates.
             </p>
@@ -167,7 +167,7 @@ export function ServicesSection({ onOpenQuote }: ServicesSectionProps) {
                     <h3 className="text-xl font-extrabold text-slate-900 group-hover:text-sky-700 transition-colors">
                       {svc.name}
                     </h3>
-                    <p className="mt-2.5 text-sm text-slate-600 leading-relaxed">
+                    <p className="mt-2.5 text-sm sm:text-base text-slate-600 leading-relaxed">
                       {svc.shortDesc}
                     </p>
 
@@ -177,7 +177,7 @@ export function ServicesSection({ onOpenQuote }: ServicesSectionProps) {
                         <Lightbulb className="w-3.5 h-3.5 text-sky-600 shrink-0" />
                         <span>Typical use case</span>
                       </div>
-                      <p className="text-xs text-slate-700 leading-relaxed">
+                      <p className="text-sm text-slate-700 leading-relaxed">
                         {svc.typicalUseCase}
                       </p>
                     </div>
@@ -227,7 +227,7 @@ export function ServicesSection({ onOpenQuote }: ServicesSectionProps) {
               <h3 className="mt-1.5 text-2xl sm:text-3xl font-extrabold text-slate-900">
                 What It Costs — Straight Pricing Policy
               </h3>
-              <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+              <p className="mt-2 text-base text-slate-600 leading-relaxed">
                 We will not pretend every job can be priced without seeing it, because it cannot.
                 Here is exactly how our pricing works before any spanner is lifted:
               </p>
@@ -274,7 +274,7 @@ export function ServicesSection({ onOpenQuote }: ServicesSectionProps) {
                     <h4 className="text-base font-extrabold text-slate-900">
                       {tier.title}
                     </h4>
-                    <p className="mt-2 text-xs text-slate-600 leading-relaxed">
+                    <p className="mt-2 text-sm sm:text-[15px] text-slate-600 leading-relaxed">
                       {tier.summary}
                     </p>
                   </div>
@@ -339,7 +339,7 @@ export function ServicesSection({ onOpenQuote }: ServicesSectionProps) {
                 >
                   {selectedService.name}
                 </h3>
-                <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
+                <p className="mt-3 text-base sm:text-[17px] text-slate-600 leading-relaxed">
                   {selectedService.fullDesc}
                 </p>
 
